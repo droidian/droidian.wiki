@@ -11,6 +11,7 @@ This is accomplished by using well-known technologies such as [libhybris](https:
 
 ## Further links
 
+* [Development status](https://github.com/orgs/droidian/projects)
 * [Blog](https://droidian.org/blog/)
 * [Twitter](https://twitter.com/droidianlinux)
 * [Droidian Images](https://github.com/droidian-images)
