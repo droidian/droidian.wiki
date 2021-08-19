@@ -1,0 +1,1 @@
+Droidian's porting guide can be found [Here](https://github.com/droidian-images/rootfs-api28gsi-all/blob/bullseye/README.md) (WIP)
