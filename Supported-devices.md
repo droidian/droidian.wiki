@@ -1,8 +1,8 @@
-# Officially supported devices
-
 Droidian aims to support Android 8, 9 and 10 (experimentally) devices, depending on device kernel's source availability.
 
 Since every device is different and might require specific changes in order to work correctly, only devices verified by the project's members are considered "Official".
+
+# Officially supported devices
 
 Here's a list of currently supported devices:
 
