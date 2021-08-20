@@ -21,7 +21,7 @@ _*reported to break phosh startup on some devices such as yggdrasil_
 # apt install stated
 ```
 
-# Android app support (Waydroid)
+# Android apps support (Waydroid)
 
 ```
 # echo "deb deb http://droidian-waydroid.repo.droidian.org/bullseye-initial-implementation/ bullseye main" > /etc/apt/sources.list.d/waydroid.list
