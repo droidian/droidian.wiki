@@ -38,7 +38,7 @@ Remember that you can currently only input numbers on the lockscreen, so choose 
 ## Connect to your device
 
 If **droidian-devtools** package is installed, it is possible to connect to Droidian from another computer via SSH from wifi or [USB Network tethering](https://docs.halium.org/en/latest/porting/debug-build/usbnet.html).
-Since password can currently be numbers, you should protect your ssh server to not allow logins via the numeric password if you want to remain safe. 
+
 
 
 
