@@ -18,7 +18,7 @@ It is possible to resize it from the android recovery running the following comm
 
 _Replace 32 with the amount of gb you want_
 
-Storage amount can be checked with:
+Available storage amount can be checked with:
 
 ```
 # df -h
