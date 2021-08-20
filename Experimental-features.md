@@ -1,5 +1,4 @@
-Some experimental features can be tested during development by adding package dedicated feature branches on the apt sources lists.
-To accomplish this you'll need to add a new repository to your apt's [sources list](https://wiki.debian.org/SourcesList).
+Some experimental features can be tested during development by adding their respective repository on the apt [sources list](https://wiki.debian.org/SourcesList).
 
 Here's some experimental branches that can be tested:
 
