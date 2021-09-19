@@ -5,12 +5,10 @@ Here's some experimental branches that can be tested:
 # Vibration and notification led
 
 ```
-# echo "deb http://droidian-feedbackd.repo.droidian.org/bullseye-libhardware/ bullseye main" > /etc/apt/sources.list.d/feedbackd.list
+# echo "deb http://droidian-feedbackd.repo.droidian.org/bullseye-gbinder/ bullseye main" > /etc/apt/sources.list.d/feedbackd.list
 # apt update
 # apt install feedbackd
 ```
-
-_*reported to break phosh startup on some devices such as yggdrasil_
 
 # Power Management
 
@@ -23,8 +21,7 @@ _*reported to break phosh startup on some devices such as yggdrasil_
 # Android apps support (Waydroid)
 
 ```
-# echo "deb deb http://droidian-waydroid.repo.droidian.org/bullseye-initial-implementation/ bullseye main" > /etc/apt/sources.list.d/waydroid.list
-# echo "deb http://droidian-pulseaudio-config-droid.repo.droidian.org/bullseye-waydroid/ bullseye main" >> /etc/apt/sources.list.d/waydroid.list
+# echo "deb deb http://droidian-waydroid.repo.droidian.org/bullseye-waydroidtool/ bullseye main" > /etc/apt/sources.list.d/waydroid.list
 # apt update
-# apt install waydroid pulseaudio-config-droid
+# apt install waydroid
 ```
