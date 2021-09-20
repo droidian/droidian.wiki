@@ -21,7 +21,7 @@ Here's some experimental branches that can be tested:
 # Android apps support (Waydroid)
 
 ```
-# echo "deb deb http://droidian-waydroid.repo.droidian.org/bullseye-waydroidtool/ bullseye main" > /etc/apt/sources.list.d/waydroid.list
+# echo "deb http://droidian-waydroid.repo.droidian.org/bullseye-waydroidtool/ bullseye main" > /etc/apt/sources.list.d/waydroid.list
 # apt update
 # apt install waydroid
 ```
