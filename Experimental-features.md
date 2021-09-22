@@ -2,14 +2,6 @@ Some experimental features can be tested during development by adding their resp
 
 Here's some experimental branches that can be tested:
 
-# Vibration and notification led
-
-```
-# echo "deb http://droidian-feedbackd.repo.droidian.org/bullseye-gbinder/ bullseye main" > /etc/apt/sources.list.d/feedbackd.list
-# apt update
-# apt install feedbackd
-```
-
 # Power Management
 
 ```
