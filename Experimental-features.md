@@ -17,3 +17,12 @@ Here's some experimental branches that can be tested:
 # apt update
 # apt install waydroid
 ```
+
+# Accelerated flatpaks
+
+```
+# echo "deb http://droidian-libhybris.repo.droidian.org/bullseye-flatpak/ bullseye main" > /etc/apt/sources.list.d/flatpak-hybris.list
+# echo "deb http://staging.repo.droidian.org/ bullseye main" >> /etc/apt/sources.list.d/flatpak-hybris.list
+# apt update
+# apt install flatpak-hybris flatpak-extension-gl-hybris flatpak-extension-gl-hybris-tls-padding
+```
