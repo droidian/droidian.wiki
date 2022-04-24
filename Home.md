@@ -17,6 +17,6 @@ This is accomplished by using well-known technologies such as [libhybris](https:
 * [Droidian Images](https://github.com/droidian-images)
 * [Bug tracker](https://github.com/droidian/meta/issues)
 
-## A collection of information.
+## Some unofficial informations
 
 *[ Information from the Matrix channel ](https://github.com/droidian/droidian/wiki/A-collection-of-information)
