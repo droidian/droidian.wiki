@@ -24,4 +24,8 @@ To resize rootfs boot TWRP and type following commands:
 
 A warning was given about a possible problem for TWRP to backup a big 'rootfs' image.
 
+# Configuration tips (04-25-2022)
+# The Mobian Wiki.
+Don't forget that Droidian come from Mobian, that come from Debian. So the same tools are used to manage the packages, the Debian's documentation is usable.  
+Dedicated to Mobian, there is the Wiki, mainly for some customizations : [Tweaks & Customizations](https://wiki.mobian.org/doku.php?id=tweaks)
 
