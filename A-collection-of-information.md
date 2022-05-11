@@ -16,6 +16,19 @@ Devices popular here with working community ports:
 * Xiaomi miatoll family (Redmi Note 9 Pro, Redmi Note 9s, Redmi Note 9 Pro Max, POCO M2)
 * Xiaomi Mi A2, Mi 6X
 
+## Unlocked phone.
+To use an other OS/ROM than the default OS of the smartphone, the smartphone must be unlocked. Be aware, in some case the warranty will be loosed.
+
+### Sony.
+https://developer.sony.com/develop/open-devices/get-started/unlock-bootloader#unlock-code
+
+### Xiaomi.
+It is not an easy operation. It is necessary to have :  
+* an account in the Xiaomi's website;
+* a SIM card with the ability to use Internet;
+* a Windows to use the Xiaomi's tools associated with the navigator and the connection with the account on the Xiaomi's website. 
+ 
+
 # Installation tips (04-23-2022)
 ## Resize 'rootfs.img'
 To resize rootfs boot TWRP and type following commands:  
