@@ -4,7 +4,7 @@ Below, I (LK555) make a collection of information from the Matrix channel. I'm n
 
 Currently supported devices 
 * F(x)tec Pro1
-* Sony Xperia 5
+* Sony Xperia 5 (still experimental - 05-06-2022)
 
 Unmantained devices that might be dropped at least from stable releases soon:  
 * Google Pixel 3a
