@@ -191,7 +191,7 @@ You can find a list of mobile-friendly Linux applications at [LinuxPhoneApps](ht
 You can ask for assistance specific to this device at [Shouko's Lab Telegram Group](https://t.me/shoukolab).
 
 
-# Xiaomi Redmo Note 7 Pro (violet)
+# Xiaomi Redmi Note 7 Pro (violet)
 **Make a backup now, as your device will be wiped.**
 ## 0. Download the needed files and tools
 - [Droidian `rootfs` and `devtools`](https://github.com/droidian-images/rootfs-api28gsi-all/releases) for `arch64` (nightly releases include devtools)
