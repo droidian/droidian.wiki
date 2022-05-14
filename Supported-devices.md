@@ -21,6 +21,7 @@ These devices are supported by members of the Droidian community, device-specifi
 - Xiaomi Mi A2 (jasmine) [Guide](https://github.com/droidian/droidian/wiki/Community-device-guides#xiaomi-mi-a2-jasmine)
 - Xiaomi 6X (wayne) [Guide](https://github.com/droidian/droidian/wiki/Community-device-guides#xiaomi-mi-6x-wayne)
 - Xiaomi Redmi Note 7 Pro (violet) [Guide](https://github.com/droidian/droidian/wiki/Community-device-guides#xiaomi-redmo-note-7-pro-violet)
+- Xiaomi Redmi Note 9 Pro / 9S / Poco M2 Pro [Guide WIP]
 - Oneplus 6/6T (enchilada/fajita) [Guide WIP]
 - Oneplus 3/3T (oneplus3) [Guide WIP]
 - Xiaomi Mi 9T (davinci) [Guide WIP]
