@@ -26,3 +26,4 @@ These devices are supported by members of the Droidian community, device-specifi
 - Oneplus 3/3T (oneplus3) [Guide WIP]
 - Xiaomi Mi 9T (davinci) [Guide WIP]
 - Asus Zenfone Max Pro M2 (X01BD) EXPERIMENTAL [Guide](https://github.com/droidian/droidian/wiki/Community-device-guides#asus-zenfone-max-pro-m2-experimental-x01bd)
+- Galaxy Note9/S9/S9+ (crownlte/starlte/star2lte) [Guide WIP]
