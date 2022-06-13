@@ -19,6 +19,11 @@ Droidian is a GNU/Linux distribution based on top of Mobian, a Debian-based dist
 </details>
 
 <details>
-<summary><b>Can an Ubuntu touch run Droidian ?<b></summary>
-Droidian based on mobian and utilises <a href="https://halium.org">halium</a> to interact Android devices, since Ubuntu touch also utilizes halium, if a device has been ported to Ubuntu Touch using halium 9 or 10, it is likely that it can run Droidian with minimal changes.
+<summary> <b>Can i run Droidian on my phone?<b></summary>
+ The list of devices that can run Droidian can be found at <a href="https://devices.droidian.org/">devices.droidian.org/</a>
+</details>
+
+<details>
+<summary><b>Can an Ubuntu touch device run Droidian ?<b></summary>
+Droidian based on Mobian and utilizes <a href="https://halium.org">halium</a> to interact Android devices, since Ubuntu touch also utilizes halium, if a device has been ported to Ubuntu Touch using halium 9 or 10, it is likely that it can run Droidian with minimal changes.
 </details>
