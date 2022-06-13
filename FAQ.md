@@ -4,7 +4,13 @@
 </details>
 
 <details>
-<summary><b>How different is droidian from mobian ? Aren't they same?<b></summary>
+<summary><b>How different is Droidian from Mobian ? Aren't they same?<b></summary>
+ Todo
+</details>
+
+
+<details>
+<summary><b>What makes Droidian different from Ubuntu touch ?<b></summary>
  Todo
 </details>
 
