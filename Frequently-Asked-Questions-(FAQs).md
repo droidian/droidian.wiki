@@ -1,4 +1,8 @@
 <details>
+  <summary><b>What is Droidian?</b></summary>
+Droidian is a GNU/Linux distribution based on top of Mobian, a Debian-based distribution for mobile devices. The goal of Droidian is to be able to run <a href="https://mobian-project.org/">Mobian </a> on Android phones.This is accomplished by using well-known technologies such as libhybris and <a href="https://halium.org/">halium</a>.Drodian is a downstream Mobian derivative
+</details>
+<details>
   <summary><b>What is Halium?</b></summary>
   Halium is the collaborative project to unify the Hardware Abstraction Layer for projects which run GNU/Linux on mobile devices with pre- installed Android.
 </details>
