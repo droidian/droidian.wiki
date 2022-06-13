@@ -44,10 +44,10 @@ Some applications may require a specific argument to be passed to run properly:
 No.Not as of now.
 
 ### How to resize the rootfs?
-for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some-useful-tools-tips-scripts#how-to-resize-the-rootfs)
+for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some-useful-tips-and-scripts#how-to-resize-the-rootfs)
 
 ### How to connect via SSH?
-for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some-useful-tips-and-tools-%5C--scripts#how-to-connect-via-ssh)
+for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some-useful-tips-and-scripts#how-to-connect-via-ssh)
 
 ### How to change password/PIN?
 Be sure to only use numbers in your password , otherwise you will be locked out at the lock screen (numeric only keyboard there).
@@ -58,7 +58,7 @@ will let you have a custom password/PIN of any length.The limited is due to the 
 once the limitation is fixed in future,you will not need be restricted to numeric password
 
 ### How to upgrade to bookworm?
-for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some-useful-tips-and-tools-%5C--scripts#upgrading-to-bookworm)
+for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some-useful-tips-and-scripts#upgrading-to-bookworm)
 
 ### I cannot launch telegram app?
 installing  "qtwayland5" package should fix the issue.
