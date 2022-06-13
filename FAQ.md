@@ -16,5 +16,5 @@
 
 <details>
 <summary><b>Can an Ubuntu touch run Droidian ?<b></summary>
-Droidian based on mobian and utilises [halium](https://halium.org) to interact Android devices, since Ubuntu touch also utilizes halium, if a device has been ported to Ubuntu Touch using halium 9 or 10, it is likely that it can run Droidian with minimal changes.
+Droidian based on mobian and utilises <a href="https://halium.org">halium</a> to interact Android devices, since Ubuntu touch also utilizes halium, if a device has been ported to Ubuntu Touch using halium 9 or 10, it is likely that it can run Droidian with minimal changes.
 </details>
