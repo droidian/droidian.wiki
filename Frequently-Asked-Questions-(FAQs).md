@@ -33,40 +33,34 @@ We rely on the Android Linux kernel and drivers to make the phone work. This is 
 Yes, Waydroid can provide a pretty much complete Android experience. Use [this](https://docs.waydro.id/usage/install-on-desktops) tutorial to install it. Alternatively, there's also [an application](https://github.com/thomashastings/waydroid-companion) to manage Waydroid.
 
 ### Can I run Flatpak applications on Droidian?
-Yes. Some applications may require a specific argument to run properly:
+Yes.The install instructions can be found [here](https://flatpak.org/setup/Debian)
+
+Some applications may require a specific argument to be passed to run properly:
+```
 --env=LD_LIBRARY_PATH=/usr/lib/aarch64-linux-gnu/libhybris:/vendor/lib64:/system/lib64:/usr/lib --env=LD_PRELOAD=
+```
 
 ### Can I run KDE or Plasma Mobile?
 No.Not as of now.
 
+### How to resize the rootfs?
+for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some-useful-tools-tips-scripts#how-to-resize-the-rootfs)
+
+### How to connect via SSH?
+for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some-useful-tips-and-tools-%5C--scripts#how-to-connect-via-ssh)
+
 ### How to change password/PIN?
 Be sure to only use numbers in your password , otherwise you will be locked out at the lock screen (numeric only keyboard there).
  
-` sudo passwd droidian` 
+``` sudo passwd droidian```
 
 will let you have a custom password/PIN of any length.The limited is due to the fact that Phosh lockscreen currently only supports numbers,
 once the limitation is fixed in future,you will not need be restricted to numeric password
 
-# How to upgrade to bookworm?
-1) Ensure your system is up-to-date (you can use the Software app)
-2) Install the droidian-upgrade-bookworm package:
+### How to upgrade to bookworm?
+for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some-useful-tips-and-tools-%5C--scripts#upgrading-to-bookworm)
 
-`sudo apt install droidian-upgrade-bookworm`
+### I cannot launch telegram app?
+installing  "qtwayland5" package should fix the issue.
 
-3) Fetch the new repositories:
-
-` sudo apt update
- sudo apt upgrade `
-
-4) Finally, do a standard dist-upgrade (note: it would be best doing this on-device):
-`
-sudo apt update
-sudo apt dist-upgrade
-`
-5) Clean up and reboot
-`
-sudo apt clean
-systemctl reboot
-`
-6) Once the system reboots, open the Software app, go to the Updates tab -> Search for updates again -> Install the remaining updates
 
