@@ -52,3 +52,34 @@ For all screen, create /etc/phosh/phoc.ini or edit a file that contains :
 
 
 You can set 'scale' at the value that you prefer.
+
+# Compilation.
+
+## Default toolchain from Eugenio (06-12-2022)
+`Eugenio
+note that the default toolchain used is the android 9 one, you're supposed to change that (in kernel-info.mk) to match your kernel
+
+Droidian ships
+
+* gcc 4.9 (legacy kernels)
+* clang-android-6.0-4691093 (recommended toolchain for android9)
+* clang-android-9.0-r353983c (recommended toolchain for android10)
+* clang-android-10.0-r370808 (recommended toolchain for android11)
+another thing to note is that the android11 toolchain is only available on bookworm
+Forwarded message from
+Eugenio
+
+    off the top of my mind:
+
+    1) if you have CONFIG_BINDERFS, disable it, as droidian doesn't create the binder devices at the moment (it will in future)
+    Just use CONFIG_ANDROID_BINDER_DEVICES as usual
+
+    2) Ensure you have CONFIG_OVERLAY_FS=y
+
+    3) super partition is not supported at the moment, so if your device has that you should put the vendor image as an unsparsed image either in /userdata/vendor.img or /var/lib/lxc/android/vendor.img
+
+    4) if your boot image is version 3 or up you can't use the instructions in the Droidian porting guide as it doesn't support building those at the moment
+
+also this message is worth reading for android 11 ports
+3) is not applicable anymore, dynamic partitons are supported
+but especially 4) might be a deal breaker (if the device actually shipped with a11)`
