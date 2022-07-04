@@ -54,8 +54,10 @@ For all screen, create /etc/phosh/phoc.ini or edit a file that contains :
 > [output:HWCOMPOSER-1]  
 > scale = 2 
 
-
 You can set 'scale' at the value that you prefer.
+
+## The Phosh's configuration.
+You can look at : `/usr/share/phosh/phoc.ini`
 
 # Compilation.
 
