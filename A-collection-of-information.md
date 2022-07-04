@@ -90,3 +90,6 @@ but especially 4) might be a deal breaker (if the device actually shipped with a
 
 ## Good practices
 On droidian is recommended to create a kernel package as the porting-guide says.
+
+## GSI
+GSI images (as in the Android sense) must work otherwise your device wouldn't get google's certification, The Halium image Droidian ships is in fact a stripped-down android gsi, that's why you don't have to build that manually
