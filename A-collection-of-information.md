@@ -11,7 +11,7 @@ Unmantained devices that might be dropped at least from stable releases soon:
 * Volla Phone
 
 Devices popular here with working community ports:  
-* OnePlus 6/6T
+* OnePlus 6/6T (https://github.com/techtino/Droidian-Install-Guide-OP6-6T-)
 * Pocophone F1, code name 'Beryllium'.
 * Xiaomi miatoll family (Redmi Note 9 Pro, Redmi Note 9s, Redmi Note 9 Pro Max, POCO M2)
 * Xiaomi Mi A2, Mi 6X
