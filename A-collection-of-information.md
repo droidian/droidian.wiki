@@ -62,8 +62,7 @@ You can look at : `/usr/share/phosh/phoc.ini`
 # Compilation.
 
 ## Default toolchain from Eugenio (06-12-2022)
-`Eugenio
-note that the default toolchain used is the android 9 one, you're supposed to change that (in kernel-info.mk) to match your kernel
+`Note that the default toolchain used is the android 9 one, you're supposed to change that (in kernel-info.mk) to match your kernel
 
 Droidian ships
 
