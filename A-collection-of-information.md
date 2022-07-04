@@ -37,6 +37,10 @@ To resize rootfs boot TWRP and type following commands:
 
 A warning was given about a possible problem for TWRP to backup a big 'rootfs' image.
 
+## Choose the slot '0' or '1' - Eugenio 06-18-2022
+you can always access android's bootctl on Droidian side so that you can switch slots (something like sudo android_bootctl set-current-slot 0/1)
+on Android you probably need root to switch those
+
 # Configuration tips (04-25-2022)
 ## The Mobian Wiki.
 Don't forget that Droidian come from Mobian, that come from Debian. So the same tools are used to manage the packages, the Debian's documentation is usable.  
