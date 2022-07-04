@@ -87,3 +87,6 @@ Eugenio
 also this message is worth reading for android 11 ports
 3) is not applicable anymore, dynamic partitons are supported
 but especially 4) might be a deal breaker (if the device actually shipped with a11)`
+
+## Good practices
+On droidian is recommended to create a kernel package as the porting-guide says.
