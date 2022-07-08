@@ -41,3 +41,6 @@ systemctl reboot
 
 The following are some of the useful tools/scripts that could help you in your droidian journey :
 - [*ut-droidian-bootconverter*](https://github.com/thomashastings/ut-droidian-bootconverter ):  A shell script that converts Ubuntu Touch boot.img files to Droidian compatible ones. 
+
+# Useful Apps:
+- [*Darkflip*](https://github.com/thomashastings/darkflip) : An app similar to  GNOME Tweaks for Phosh (a gsettings wrapper with yad)
