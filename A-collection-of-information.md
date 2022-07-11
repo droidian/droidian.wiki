@@ -108,8 +108,9 @@ but especially 4) might be a deal breaker (if the device actually shipped with a
 [Android & Linux Development - How to upstream the android kernel](https://youtu.be/ZDqJvOj3-aE)
 
 https://baalajimaestro.me/posts/2020/07/kernel-for-newbies/
+[Baalajimaestro - Kernel for newbies](https://baalajimaestro.me/posts/kernel-for-newbies/)
 
-https://youtu.be/598Xe7OsPuU
+[linuxhint - Linux kernel Development](https://youtu.be/598Xe7OsPuU)
 
 https://youtu.be/cueEGjQES9o
 
