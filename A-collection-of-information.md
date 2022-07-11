@@ -113,3 +113,7 @@ On droidian is recommended to create a kernel package as the porting-guide says.
 
 ## GSI
 GSI images (as in the Android sense) must work otherwise your device wouldn't get google's certification, The Halium image Droidian ships is in fact a stripped-down android gsi, that's why you don't have to build that manually
+
+# Tricks.
+## Backup an encrypted partition (Eugenio / 2022-07-11).
+`ssh root@192.168.2.15 "dd if=/dev/mapper/droidian_encrypted | gzip -c" | dd of=bk.img.gz status=progress`
