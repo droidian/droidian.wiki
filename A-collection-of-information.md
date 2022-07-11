@@ -97,7 +97,7 @@ but especially 4) might be a deal breaker (if the device actually shipped with a
 
 [xda-developers.com - REFERNCE How to compile an Android kernel.3627297](https://forum.xda-developers.com/t/reference-how-to-compile-an-android-kernel.3627297/)
 
-[xda-developers.com - Guide/Noobs Familiar]How To Build Android Kernel With Features!](https://forum.xda-developers.com/t/guide-noobs-familiar-how-to-build-android-kernel-with-features.3654336/)
+[xda-developers.com - Guide/Noobs Familiar - How To Build Android Kernel With Features!](https://forum.xda-developers.com/t/guide-noobs-familiar-how-to-build-android-kernel-with-features.3654336/)
 
 [xda-developers.com - Guide/Working with Android Kernel from Scratch](https://forum.xda-developers.com/t/guide-working-with-android-kernel-from-scratch.3909887/)
 
