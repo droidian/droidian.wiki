@@ -90,21 +90,22 @@ also this message is worth reading for android 11 ports
 but especially 4) might be a deal breaker (if the device actually shipped with a11)`
 
 ## Links on the compilation (2022-07-10 From Jesus).
-http://goo.gl/b3A2EX
 
-https://www.geeksforgeeks.org/compile-our-own-android-kernel-in-5-simple-steps/
+[xda-developers.com - REFERENCE: How to compile an Android kernel](https://forum.xda-developers.com/t/reference-how-to-compile-an-android-kernel.3627297/)
 
-https://forum.xda-developers.com/t/reference-how-to-compile-an-android-kernel.3627297/
+[geeksforgeeks.org - compile-our-own-android-kernel-in-5-simple-steps](https://www.geeksforgeeks.org/compile-our-own-android-kernel-in-5-simple-steps/)
 
-https://forum.xda-developers.com/t/guide-noobs-familiar-how-to-build-android-kernel-with-features.3654336/
+[xda-developers.com - REFERNCE How to compile an Android kernel.3627297](https://forum.xda-developers.com/t/reference-how-to-compile-an-android-kernel.3627297/)
 
-https://forum.xda-developers.com/t/guide-working-with-android-kernel-from-scratch.3909887/
+[xda-developers.com - Guide/Noobs Familiar]How To Build Android Kernel With Features!](https://forum.xda-developers.com/t/guide-noobs-familiar-how-to-build-android-kernel-with-features.3654336/)
 
-https://appuals.com/how-to-update-your-android-kernel-to-latest-linux-stable/
+[xda-developers.com - Guide/Working with Android Kernel from Scratch](https://forum.xda-developers.com/t/guide-working-with-android-kernel-from-scratch.3909887/)
 
-https://youtu.be/b8-eOfWviU0
+[appuals.com - How to Update your Android Kernel to Latest Linux Stable](https://appuals.com/how-to-update-your-android-kernel-to-latest-linux-stable/)
 
-https://youtu.be/ZDqJvOj3-aE
+[Terminal_Heat_Sink - Compile a custom android kernel for Asus ROG Phone 2 using clang 10](https://youtu.be/b8-eOfWviU0)
+
+[Android & Linux Development - How to upstream the android kernel](https://youtu.be/ZDqJvOj3-aE)
 
 https://baalajimaestro.me/posts/2020/07/kernel-for-newbies/
 
@@ -113,6 +114,8 @@ https://youtu.be/598Xe7OsPuU
 https://youtu.be/cueEGjQES9o
 
 https://cyberknight777.dev/posts/2021/09/how-to-rebase-a-kernel/
+
+[Proton CLANG - This is a LLVM and Clang compiler toolchain built for kernel development.](https://github.com/kdrag0n/proton-clang) From Proxer05
 
 ## Good practices
 On droidian is recommended to create a kernel package as the porting-guide says.
