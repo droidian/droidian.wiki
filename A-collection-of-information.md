@@ -89,6 +89,31 @@ also this message is worth reading for android 11 ports
 3) is not applicable anymore, dynamic partitons are supported
 but especially 4) might be a deal breaker (if the device actually shipped with a11)`
 
+## Links on the compilation (2022-07-10 From Jesus).
+http://goo.gl/b3A2EX
+
+https://www.geeksforgeeks.org/compile-our-own-android-kernel-in-5-simple-steps/
+
+https://forum.xda-developers.com/t/reference-how-to-compile-an-android-kernel.3627297/
+
+https://forum.xda-developers.com/t/guide-noobs-familiar-how-to-build-android-kernel-with-features.3654336/
+
+https://forum.xda-developers.com/t/guide-working-with-android-kernel-from-scratch.3909887/
+
+https://appuals.com/how-to-update-your-android-kernel-to-latest-linux-stable/
+
+https://youtu.be/b8-eOfWviU0
+
+https://youtu.be/ZDqJvOj3-aE
+
+https://baalajimaestro.me/posts/2020/07/kernel-for-newbies/
+
+https://youtu.be/598Xe7OsPuU
+
+https://youtu.be/cueEGjQES9o
+
+https://cyberknight777.dev/posts/2021/09/how-to-rebase-a-kernel/
+
 ## Good practices
 On droidian is recommended to create a kernel package as the porting-guide says.
 
