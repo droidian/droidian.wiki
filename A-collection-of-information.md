@@ -1,23 +1,38 @@
 Below, I (LK555) make a collection of information from the Matrix channel. I'm not a developer, I only try to work like an archivist that record the information that seems frequently given. So, if all developers write that 'The pigs can fly', you probably find here this sentence ;-)
 
-# The devices (04-23-2022)
+# The devices (11-06-2022)
 
 Currently supported devices 
 * F(x)tec Pro1
-* Sony Xperia 5 (still experimental - 05-06-2022)
-
-Unmantained devices that might be dropped at least from stable releases soon:  
-* Google Pixel 3a
-* Volla Phone
+* Sony Xperia 5 (bahamut)
+* Volla Phone (volla-yggdrasil)
 
 Devices popular here with working community ports:  
-* OnePlus 6/6T (https://github.com/techtino/Droidian-Install-Guide-OP6-6T-)
-* Pocophone F1, code name 'Beryllium'.
-* Xiaomi miatoll family (Redmi Note 9 Pro, Redmi Note 9s, Redmi Note 9 Pro Max, POCO M2)
-* Xiaomi Mi A2, Mi 6X
+* Asus Zenfone Max Pro M2 (X01BD) EXPERIMENTAL [install guide](https://github.com/thomashastings/droidian-x01bd-guide]
+* OnePlus 6/6T [install guide](https://github.com/techtino/Droidian-Install-Guide-OP6-6T-)
+* Oneplus 3/3T (oneplus3)
+* Pocophone F1 (beryllium) [install guide](https://devices.droidian.org/devices/beryllium)
+* Poco M2 Pro / Xiaomi Redmi Note 9 Pro / Pro Max / 9S (miatoll) [install guide](https://devices.droidian.org/devices/miatoll)
+* Xiaomi 6X (wayne) [install guide](https://devices.droidian.org/devices/wayne)
+* Xiaomi Mi A2 (jasmine) [install guide](https://devices.droidian.org/devices/jasmine)
+* Xiaomi Mi 9T (davinci)
+* Xiaomi Redmi Note 7 Pro (violet) [install guide](https://devices.droidian.org/devices/violet)
+* Xiaomi MIX 3 (perseus) [install guide](https://devices.droidian.org/devices/perseus)
+* Xiaomi Redmi 9A (dandelion) [install guide](https://devices.droidian.org/devices/dandelion)
+* Xiaomi Redmi 9C (angelica) [install guide](https://devices.droidian.org/devices/angelica)
+* Xiaomi Poco X3 (karna) [install guide](https://devices.droidian.org/devices/karna)
+* Xiaomi Poco X3 NFC (surya) [install guide](https://devices.droidian.org/devices/surya)
+* Xiaomi Redmi 7 (onclite) [install guide](https://devices.droidian.org/devices/onclite)
+* Xiaomi Redmi Note 7 (lavender) [install guide](https://devices.droidian.org/devices/lavender)
+* Samsung Galaxy S9 (starlte) [install guide](https://devices.droidian.org/devices/starlte)
+* Samsung Galaxy S9+ (star2lte) [install guide](https://devices.droidian.org/devices/star2lte)
+* Samsung Galaxy Note 9 (crownlte) [install guide](https://devices.droidian.org/devices/crownlte)
 
 ## Unlocked phone.
 To use an other OS/ROM than the default OS of the smartphone, the smartphone must be unlocked. Be aware, in some case the warranty will be loosed.
+
+### OnePlus.
+Not really sure how but I found this page https://www.oneplus.com/support/answer/detail/op588
 
 ### Sony.
 https://developer.sony.com/develop/open-devices/get-started/unlock-bootloader#unlock-code
@@ -28,6 +43,8 @@ It is not an easy operation. It is necessary to have :
 * a SIM card with the ability to use Internet;
 * a Windows to use the Xiaomi's tools associated with the navigator and the connection with the account on the Xiaomi's website. 
  
+### Samsung.
+~~just do a quick search on how to boot in unlock mode~~ (will add a guide later)
 
 # Installation tips (04-23-2022)
 ## Resize 'rootfs.img'
