@@ -8,7 +8,7 @@ Currently supported devices
 * Volla Phone (volla-yggdrasil)
 
 Devices popular here with working community ports:  
-* Asus Zenfone Max Pro M2 (X01BD) EXPERIMENTAL [install guide](https://github.com/thomashastings/droidian-x01bd-guide]
+* Asus Zenfone Max Pro M2 (X01BD) EXPERIMENTAL [install guide](https://github.com/thomashastings/droidian-x01bd-guide)
 * OnePlus 6/6T [install guide](https://github.com/techtino/Droidian-Install-Guide-OP6-6T-)
 * Oneplus 3/3T (oneplus3)
 * Pocophone F1 (beryllium) [install guide](https://devices.droidian.org/devices/beryllium)
