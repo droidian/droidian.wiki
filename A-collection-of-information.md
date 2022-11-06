@@ -28,6 +28,9 @@ Devices popular here with working community ports:
 * Samsung Galaxy S9+ (star2lte) [install guide](https://devices.droidian.org/devices/star2lte)
 * Samsung Galaxy Note 9 (crownlte) [install guide](https://devices.droidian.org/devices/crownlte)
 
+Candidate devices (works just fine on latest droidian but requires some tinkering, [telegram channel for help](https://t.me/DroidianLinux))
+* Google Pixel 3a (sargo)
+
 ## Unlocked phone.
 To use an other OS/ROM than the default OS of the smartphone, the smartphone must be unlocked. Be aware, in some case the warranty will be loosed.
 
