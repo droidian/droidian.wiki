@@ -3,7 +3,8 @@ Below, I (LK555) make a collection of information from the Matrix channel. I'm n
 # The devices (11-06-2022)
 
 Currently supported devices 
-* F(x)tec Pro1
+* F(x)tec Pro¹ (qx1000)
+* F(x)tec Pro¹-X (qx1050)
 * Sony Xperia 5 (bahamut)
 * Volla Phone (volla-yggdrasil)
 
