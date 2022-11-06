@@ -101,13 +101,7 @@ Eugenio
 
     2) Ensure you have CONFIG_OVERLAY_FS=y
 
-    3) super partition is not supported at the moment, so if your device has that you should put the vendor image as an unsparsed image either in /userdata/vendor.img or /var/lib/lxc/android/vendor.img
-
     4) if your boot image is version 3 or up you can't use the instructions in the Droidian porting guide as it doesn't support building those at the moment
-
-also this message is worth reading for android 11 ports
-3) is not applicable anymore, dynamic partitons are supported
-but especially 4) might be a deal breaker (if the device actually shipped with a11)`
 
 ## Links on the compilation (2022-07-10 From Jesus).
 
