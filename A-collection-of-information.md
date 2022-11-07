@@ -51,8 +51,7 @@ It is not an easy operation. It is necessary to have :
 
 For modern Samsung phones
 
-- Usuaully the following method :-
-
+Usuaully the following method :-
 * Settings -> About phone -> click a couple of time on build number to enable Developer options (Enter pattern/password if prompted to)
 * Settings -> Developer options -> Enable OEM unlocking
 * Power off the phone
@@ -62,8 +61,7 @@ For modern Samsung phones
 * (WARNING, This will ERASE all your data), Long press on Volume Up should take you to unlock mode
 
 For older phones (which droidian will *probably* not work with anyways but you can try if you have halium or stuff)
-
-Just do a quick search on "How to unlock bootloader of (Device Name/CODENAME)"
+* Just do a quick search on "How to unlock bootloader of (Device Name/CODENAME)"
 
 # Installation tips (04-23-2022)
 ## Resize 'rootfs.img'
