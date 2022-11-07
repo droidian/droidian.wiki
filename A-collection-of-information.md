@@ -76,7 +76,7 @@ you can always access android's bootctl on Droidian side so that you can switch 
 on Android you probably need root to switch those
 
 # Configuration tips (11-07-2022)
-[This should be a better wiki](https://github.com/droidian/porting-guide/blob/master/debugging-tips.md)
+[This should be a better guide](https://github.com/droidian/porting-guide/blob/master/debugging-tips.md)
 
 ## The Mobian Wiki.
 Don't forget that Droidian come from Mobian, that come from Debian. So the same tools are used to manage the packages, the Debian's documentation is usable.  
