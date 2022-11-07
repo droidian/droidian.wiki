@@ -75,7 +75,9 @@ A warning was given about a possible problem for TWRP to backup a big 'rootfs' i
 you can always access android's bootctl on Droidian side so that you can switch slots (something like sudo android_bootctl set-current-slot 0/1)
 on Android you probably need root to switch those
 
-# Configuration tips (04-25-2022)
+# Configuration tips (11-07-2022)
+[This should be a better wiki](https://github.com/droidian/porting-guide/blob/master/debugging-tips.md)
+
 ## The Mobian Wiki.
 Don't forget that Droidian come from Mobian, that come from Debian. So the same tools are used to manage the packages, the Debian's documentation is usable.  
 Dedicated to Mobian, there is the Wiki, mainly for some customizations : [Tweaks & Customizations](https://wiki.mobian.org/doku.php?id=tweaks)
