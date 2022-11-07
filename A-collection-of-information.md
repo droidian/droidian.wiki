@@ -48,6 +48,19 @@ It is not an easy operation. It is necessary to have :
 * a Windows to use the Xiaomi's tools associated with the navigator and the connection with the account on the Xiaomi's website. 
  
 ### Samsung.
+
+(For modern Samsung phones)
+
+Usuaully the following method :-
+
+* Settings -> About phone -> click a couple of time on build number to enable Developer options (Enter pattern/password if prompted to)
+* Settings -> Developer options -> Enable OEM unlocking
+* Power off the phone
+* Connect USB into PC and Phone
+* Hold Volume Up + Volume Down
+* A blue screen should appear with few options
+* (WARNING, This will ERASE all your data), Long press on Volume Up should take you to unlock mode
+
 ~~just do a quick search on how to boot in unlock mode~~ (will add a guide later)
 
 # Installation tips (04-23-2022)
