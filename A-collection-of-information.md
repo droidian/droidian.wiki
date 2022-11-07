@@ -49,7 +49,7 @@ It is not an easy operation. It is necessary to have :
  
 ### Samsung.
 
-(For modern Samsung phones)
+For modern Samsung phones
 
 Usuaully the following method :-
 
@@ -61,7 +61,9 @@ Usuaully the following method :-
 * A blue screen should appear with few options
 * (WARNING, This will ERASE all your data), Long press on Volume Up should take you to unlock mode
 
-~~just do a quick search on how to boot in unlock mode~~ (will add a guide later)
+For older phones (which droidian will *probably* not work with anyways but you can try if you have halium or stuff)
+
+Just do a quick search on "How to unlock bootloader of (Device Name/CODENAME)"
 
 # Installation tips (04-23-2022)
 ## Resize 'rootfs.img'
