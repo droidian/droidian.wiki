@@ -51,7 +51,7 @@ It is not an easy operation. It is necessary to have :
 
 For modern Samsung phones
 
-#### Usuaully the following method :-
+- Usuaully the following method :-
 
 * Settings -> About phone -> click a couple of time on build number to enable Developer options (Enter pattern/password if prompted to)
 * Settings -> Developer options -> Enable OEM unlocking
