@@ -1,4 +1,4 @@
-Below, I (LK555) make a collection of information from the Matrix channel. I'm not a developer, I only try to work like an archivist that record the information that seems frequently given. So, if all developers write that 'The pigs can fly', you probably find here this sentence ;-)
+Here is a list of information provided by the community to ease the usage of Droidian for the end user
 
 # The devices (13-02-2023)
 
