@@ -1,10 +1,5 @@
-# Installing Droidian
-
-* [Halium 9 devices](https://github.com/droidian-images/rootfs-api28gsi-all/blob/bullseye/README.md)
-* [Halium 10 devices](https://github.com/droidian-images/rootfs-api20gsi-all/blob/bullseye/README.md) (WIP)
-
 # Debugging tips:
-When porting a new device, you might (will) encounter some issues.It's unlikely that everything will work fine at first boot, so strap in, read this [document](https://github.com/droidian/porting-guide/blob/master/debugging-tips.md).It will help you.  
+When porting a new device, you might (will) encounter some issues.It's unlikely that everything will work fine at first boot, so strap in, read this [document](https://github.com/droidian/porting-guide). It will help you.  
 # Post installation
 ## Resize rootfs
 
