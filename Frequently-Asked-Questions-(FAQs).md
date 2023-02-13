@@ -6,10 +6,11 @@
  Halium is the collaborative project to unify the Hardware Abstraction Layer for projects which run GNU/Linux on mobile devices with pre- installed Android.
 
 ### How different is Droidian from Mobian ? Aren't they same?
- Todo
+ Droidian uses the Halium container in combination with libhybris to use Android drivers in a Linux userspace. On the other hand, Mobian uses fully open source drivers and a mainline kernel to achieve the same outcome
 
 ### What makes Droidian different from Ubuntu touch ?
- Todo
+ Droidian uses Debian (Originally Mobian) as a base and It can be treated as a desktop operating system modified to run on Android devices.
+ While Ubuntu Touch is built as a GNU/Linux operating system with user friendliness in mind.
 
 ### Which device is the best to give Droidian a try? 
 Have a look at the list of [officially supported devices](https://devices.droidian.org/devices/).
@@ -19,9 +20,9 @@ Have a look at the list of [officially supported devices](https://devices.droidi
 
 ### My device is not listed at devices.droidian.org. What should i do now?
  If you do not find you device listed and you devices has a GSI based halium 9/10 based port already available, you can download the rootfs and install instruction from the readme files from links mentioned below :
-- [Android 9 (API28) official](https://github.com/droidian-images/rootfs-api28gsi-all)
-- [Android 10 (API28) official](https://github.com/droidian-images/rootfs-api29gsi-all)
-- [Android 11 (API28) official](https://github.com/droidian-images/rootfs-api30gsi-all)
+- [Android 9 (API28) official](https://github.com/droidian-images/droidian/releases)
+- [Android 10 (API29) official](https://github.com/droidian-images/droidian/releases)
+- [Android 11 (API30) official](https://github.com/droidian-images/droidian/releases)
 
 ### Can an Ubuntu touch devices run Droidian ?
  Droidian based on Mobian and utilizes halium to interact Android devices, since Ubuntu touch also utilizes halium, if a device has been ported to Ubuntu Touch using halium 9 or 10, it is likely that it can run Droidian with minimal changes.
@@ -56,11 +57,3 @@ Be sure to only use numbers in your password , otherwise you will be locked out 
 
 will let you have a custom password/PIN of any length.The limited is due to the fact that Phosh lockscreen currently only supports numbers,
 once the limitation is fixed in future,you will not need be restricted to numeric password
-
-### How to upgrade to bookworm?
-for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some-useful-tips-and-scripts#upgrading-to-bookworm)
-
-### I cannot launch telegram app?
-installing  "qtwayland5" package should fix the issue.
-
-
