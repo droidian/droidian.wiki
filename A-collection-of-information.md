@@ -1,6 +1,6 @@
 Below, I (LK555) make a collection of information from the Matrix channel. I'm not a developer, I only try to work like an archivist that record the information that seems frequently given. So, if all developers write that 'The pigs can fly', you probably find here this sentence ;-)
 
-# The devices (11-06-2022)
+# The devices (13-02-2023)
 
 Currently supported devices 
 * F(x)tec Pro¹ (qx1000)
@@ -37,7 +37,9 @@ These devices have had past support for Droidian, but may no longer have active 
 To use an other OS/ROM than the default OS of the smartphone, the smartphone must be unlocked. Be aware, in some case the warranty will be loosed.
 
 ### OnePlus.
-Not really sure how but I found this page https://www.oneplus.com/support/answer/detail/op588
+Enable OEM unlock and USB debugging
+Boot to fastboot
+`fastboot oem unlock`
 
 ### Sony.
 https://developer.sony.com/develop/open-devices/get-started/unlock-bootloader#unlock-code
@@ -138,10 +140,10 @@ https://baalajimaestro.me/posts/2020/07/kernel-for-newbies/
 [Proton CLANG - This is a LLVM and Clang compiler toolchain built for kernel development.](https://github.com/kdrag0n/proton-clang) From Proxer05
 
 ## Good practices
-On droidian is recommended to create a kernel package as the porting-guide says.
+On Droidian it is recommended to create a kernel package as the porting-guide says.
 
 ## GSI
-GSI images (as in the Android sense) must work otherwise your device wouldn't get google's certification, The Halium image Droidian ships is in fact a stripped-down android gsi, that's why you don't have to build that manually
+GSI images (as in the Android sense) must work otherwise your device wouldn't get google's certification, The Halium image Droidian ships is in fact a stripped-down Android GSI, that's why you don't have to build that manually
 
 # Tricks.
 ## Backup an encrypted partition (Eugenio / 2022-07-11).
