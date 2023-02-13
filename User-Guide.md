@@ -1,5 +1,5 @@
 # Debugging tips:
-When porting a new device, you might (will) encounter some issues.It's unlikely that everything will work fine at first boot, so strap in, read this [document](https://github.com/droidian/porting-guide). It will help you.  
+When porting a new device, you might (will) encounter some issues.It's unlikely that everything will work fine at first boot, so strap in, read the [porting guide](https://github.com/droidian/porting-guide).
 # Post installation
 ## Resize rootfs
 
