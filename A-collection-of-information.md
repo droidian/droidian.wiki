@@ -72,6 +72,16 @@ To resize rootfs boot TWRP and type following commands:
 `# e2fsck -f /data/rootfs.img`  
 `# resize2fs /data/rootfs.img 16G`  
 
+## Hotspot network
+Hotspot networks don't have access to mobile data as no routing is done. to fix this iptables can be configured to route the data.
+Run these commands line by line
+'sudo sysctl net.ipv4.ip_forward=1'
+'sudo iptables -t nat -A POSTROUTING -o rmnet_data0 -j MASQUERADE
+'sudo iptables -A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+'sudo iptables -A FORWARD -i wlan0 -o rmnet_data0 -j ACCEPT'
+
+Check the interface 'rmnet_data'. it might be 0 or 1 or another number.
+
 A warning was given about a possible problem for TWRP to backup a big 'rootfs' image.
 
 ## Choose the slot '0' or '1' - Eugenio 06-18-2022
