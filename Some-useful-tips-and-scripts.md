@@ -11,36 +11,38 @@ This will resize the rootfs to 16 GB.
 
 ## How to connect via SSH?
 ```
-ssh droidian@10.15.19.82, the password is 1234
+ssh droidian@10.15.19.82
 ```
-## Upgrading to Bookworm
-If are currently on bullseye, to upgrade to bookworn followed the below mentioned steps:
-1) Ensure your system is up-to-date (you can use the Software app)
-2) Install the droidian-upgrade-bookworm package:
-```
-sudo apt install droidian-upgrade-bookworm
-```
-3) Fetch the new repositories:
-``` 
-sudo apt update
-sudo apt upgrade 
-```
-4) Finally, do a standard dist-upgrade (note: it would be best doing this on-device):
-```
-sudo apt update
-sudo apt dist-upgrade
-```
-5) Clean up and reboot
-```
-sudo apt clean
-systemctl reboot
-```
-6) Once the system reboots, open the Software app, go to the Updates tab -> Search for updates again -> Install the remaining updates
+the password is 1234 by default
 
-# Useful tools/scripts
+## Change password
+Open up the terminal app and run
 
-The following are some of the useful tools/scripts that could help you in your droidian journey :
-- [*ut-droidian-bootconverter*](https://github.com/thomashastings/ut-droidian-bootconverter ):  A shell script that converts Ubuntu Touch boot.img files to Droidian compatible ones. 
+```
+sudo passwd droidian
+```
 
-# Useful Apps:
-- [*Darkflip*](https://github.com/thomashastings/darkflip) : An app similar to  GNOME Tweaks for Phosh (a gsettings wrapper with yad)
+## Hotspot has no internet
+Open up the terminal app and run
+
+```
+/usr/sbin/ifconfig
+```
+
+Look for an interface with the name `rmnet_dataX` (X can be any number)
+
+After that run
+
+```
+sudo sysctl net.ipv4.ip_forward=1
+sudo iptables -t nat -A POSTROUTING -o rmnet_data0 -j MASQUERADE
+sudo iptables -A FORWARD -m conntrack --ctstate RELATED,ESTABLISHED -j ACCEPT
+sudo iptables -A FORWARD -i wlan0 -o rmnet_data0 -j ACCEPT
+```
+
+make sure to replace rmnet_data0 with your interface
+
+## Enable desktop mode without a monitor plugged in
+
+in `/etc/machine-info` change the value of CHASSIS from handset to desktop.
+To go back to default change it back to handset
