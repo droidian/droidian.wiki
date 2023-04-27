@@ -44,4 +44,5 @@ for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some
 
 ### How to change password/PIN?
  Although the virtual keyboard can be used to input letters as well, we recommend to use numbers only.
+
 ```sudo passwd droidian```
