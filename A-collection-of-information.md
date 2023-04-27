@@ -6,9 +6,8 @@ Currently supported devices
 * F(x)tec Pro¹ (qx1000)
 * F(x)tec Pro¹-X (qx1050)
 * Sony Xperia 5 (bahamut)
-
+* Google Pixel 3a/3a XL (sargo/bonito)
 Devices popular here with working community ports:
-* Google Pixel 3a/3a XL (sargo/bonito)	[install guide](https://github.com/droidian-sargo/device-page)
 * Moto G Power (sofia)	[install guide](https://github.com/arpio23/droidian-images)
 * Poco M2 Pro / Xiaomi Redmi Note 9 Pro / Pro Max / 9S (miatoll) [install guide](https://github.com/miatoll-linux/droidian)
 * Xiaomi Redmi Note 7 Pro (violet) [install guide](https://devices.droidian.org/devices/violet)
@@ -19,9 +18,10 @@ Devices popular here with working community ports:
 * Xiaomi Poco X3 NFC (surya) [install guide](https://devices.droidian.org/devices/surya)
 * Xiaomi Redmi 7 (onclite) [install guide](https://github.com/droidian-onclite/device-page)
 * Xiaomi Redmi Note 7 (lavender) [install guide](https://github.com/droidian-lavender/device-page)
-* Samsung Galaxy S9 (starlte) [install guide](https://devices.droidian.org/devices/starlte)
-* Samsung Galaxy S9+ (star2lte) [install guide](https://devices.droidian.org/devices/star2lte)
-* Samsung Galaxy Note 9 (crownlte) [install guide](https://devices.droidian.org/devices/crownlte)
+* Samsung Galaxy S9 (Qualcomm) (starqlte) [install guide](https://github.com/droidian-starqlte/droidian-images)
+* Samsung Galaxy S9 (Exynos) (starlte) [install guide](https://devices.droidian.org/devices/starlte)
+* Samsung Galaxy S9+ (Exynos) (star2lte) [install guide](https://devices.droidian.org/devices/star2lte)
+* Samsung Galaxy Note 9 (Exynos) (crownlte) [install guide](https://devices.droidian.org/devices/crownlte)
 
 These devices have had past support for Droidian, but may no longer have active maintenance and could be running outdated versions with broken packages. Installing on these devices may result in numerous issues and roadblocks. If you are interested in maintaining the device or contributing to its progress, please reach out to the [Droidian Telegram](https://t.me/DroidianLinux) group or submit a merge request.
 * Asus Zenfone Max Pro M2 (X01BD)
@@ -54,7 +54,7 @@ It is not an easy operation. It is necessary to have :
 
 For modern Samsung phones
 
-Usuaully the following method :-
+Usually the following method :-
 * Settings -> About phone -> click a couple of time on build number to enable Developer options (Enter pattern/password if prompted to)
 * Settings -> Developer options -> Enable OEM unlocking
 * Power off the phone
@@ -63,7 +63,7 @@ Usuaully the following method :-
 * A blue screen should appear with few options
 * (WARNING, This will ERASE all your data), Long press on Volume Up should take you to unlock mode
 
-For older phones (which droidian will *probably* not work with anyways but you can try if you have halium or stuff)
+For older phones (which Droidian will *probably* not work with anyways but you can try if you have Halium or stuff)
 * Just do a quick search on "How to unlock bootloader of (Device Name/CODENAME)"
 
 # Installation tips (04-23-2022)
@@ -94,71 +94,28 @@ on Android you probably need root to switch those
 
 # Configuration tips (11-07-2022)
 ## The Mobian Wiki.
-Don't forget that Droidian come from Mobian, that come from Debian. So the same tools are used to manage the packages, the Debian's documentation is usable.  
-Dedicated to Mobian, there is the Wiki, mainly for some customizations : [Tweaks & Customizations](https://wiki.mobian.org/doku.php?id=tweaks)
+Most of Mobian's tweaks also apply to Droidian: [Tweaks & Customizations](https://wiki.mobian.org/doku.php?id=tweaks)
 
 ## How to change the scale.
-You can read the Mobian's Wiki : [Display related tweaks](https://wiki.mobian.org/doku.php?id=tweaks#display-related-tweaks). 
+Phosh scaling can be changed using the following guide: [Phosh scaling](https://github.com/droidian/porting-guide/blob/master/debugging-tips.md#phosh-scaling). 
 
-For all screen, create /etc/phosh/phoc.ini or edit a file that contains : 
+Create /etc/phosh/phoc.ini and change the following:
 
 > [output:HWCOMPOSER-1]  
 > scale = 2 
 
 You can set 'scale' at the value that you prefer.
 
-## The Phosh's configuration.
-You can look at : `/usr/share/phosh/phoc.ini`
+## Phosh configuration.
+The default Phosh configuration can be inspected at `/usr/share/phosh/phoc.ini`
 
-# Compilation.
+## Porting guide
+Refer to the porting guide to learn to compile and build Droidian for a device.
 
-## Default toolchain from Eugenio (06-12-2022)
-`Note that the default toolchain used is the android 9 one, you're supposed to change that (in kernel-info.mk) to match your kernel
-
-Droidian ships
-
-* gcc 4.9 (legacy kernels)
-* clang-android-6.0-4691093 (recommended toolchain for android9)
-* clang-android-9.0-r353983c (recommended toolchain for android10)
-* clang-android-10.0-r370808 (recommended toolchain for android11)
-another thing to note is that the android11 toolchain is only available on bookworm
-Forwarded message from
-Eugenio
-
-    off the top of my mind:
-
-    1) if you have CONFIG_BINDERFS, disable it, as droidian doesn't create the binder devices at the moment (it will in future)
-    Just use CONFIG_ANDROID_BINDER_DEVICES as usual
-
-    2) Ensure you have CONFIG_OVERLAY_FS=y
-
-    4) if your boot image is version 3 or up you can't use the instructions in the Droidian porting guide as it doesn't support building those at the moment
-
-## Links on the compilation (2022-07-10 From Jesus).
-
-[xda-developers.com - REFERENCE: How to compile an Android kernel](https://forum.xda-developers.com/t/reference-how-to-compile-an-android-kernel.3627297/)  
-[geeksforgeeks.org - Compile our own Android Kernel in 5 Simple Steps](https://www.geeksforgeeks.org/compile-our-own-android-kernel-in-5-simple-steps/)  
-[xda-developers.com - REFERNCE How to compile an Android kernel.3627297](https://forum.xda-developers.com/t/reference-how-to-compile-an-android-kernel.3627297/)  
-[xda-developers.com - Guide/Noobs Familiar - How To Build Android Kernel With Features!](https://forum.xda-developers.com/t/guide-noobs-familiar-how-to-build-android-kernel-with-features.3654336/)  
-[xda-developers.com - Guide/Working with Android Kernel from Scratch](https://forum.xda-developers.com/t/guide-working-with-android-kernel-from-scratch.3909887/)  
-[appuals.com - How to Update your Android Kernel to Latest Linux Stable](https://appuals.com/how-to-update-your-android-kernel-to-latest-linux-stable/)  
-[Terminal_Heat_Sink - Compile a custom android kernel for Asus ROG Phone 2 using clang 10](https://youtu.be/b8-eOfWviU0)  
-[Android & Linux Development - How to upstream the android kernel](https://youtu.be/ZDqJvOj3-aE)  
-
-https://baalajimaestro.me/posts/2020/07/kernel-for-newbies/  
-[Baalajimaestro - Kernel for newbies](https://baalajimaestro.me/posts/kernel-for-newbies/)
-
-[Linuxhint - Linux kernel Development](https://youtu.be/598Xe7OsPuU)  
-[Ashish Johnson -How to compile any Android stock kernel](https://youtu.be/cueEGjQES9o)  
-[Cyberknight777 - How to Rebase a Kernel](https://cyberknight777.dev/posts/2021/09/how-to-rebase-a-kernel/)  
-[Proton CLANG - This is a LLVM and Clang compiler toolchain built for kernel development.](https://github.com/kdrag0n/proton-clang) From Proxer05
-
-## Good practices
-On Droidian it is recommended to create a kernel package as the porting-guide says.
+The porting guide can be viewed [here](https://github.com/droidian/porting-guide/)
 
 ## GSI
 GSI images (as in the Android sense) must work otherwise your device wouldn't get google's certification, The Halium image Droidian ships is in fact a stripped-down Android GSI, that's why you don't have to build that manually
 
-# Tricks.
 ## Backup an encrypted partition (Eugenio / 2022-07-11).
 `ssh root@192.168.2.15 "dd if=/dev/mapper/droidian_encrypted | gzip -c" | dd of=bk.img.gz status=progress`
