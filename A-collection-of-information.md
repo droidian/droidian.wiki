@@ -1,6 +1,6 @@
 Here is a list of information provided by the community to ease the usage of Droidian for the end user
 
-# The devices (13-02-2023)
+# The devices (26-04-2023)
 
 ## Currently supported devices 
 * F(x)tec Pro¹ (qx1000)
