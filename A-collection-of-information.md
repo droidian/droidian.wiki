@@ -2,12 +2,13 @@ Here is a list of information provided by the community to ease the usage of Dro
 
 # The devices (13-02-2023)
 
-Currently supported devices 
+## Currently supported devices 
 * F(x)tec Pro¹ (qx1000)
 * F(x)tec Pro¹-X (qx1050)
 * Sony Xperia 5 (bahamut)
 * Google Pixel 3a/3a XL (sargo/bonito)
-Devices popular here with working community ports:
+
+## Devices popular here with working community ports:
 * Moto G Power (sofia)	[install guide](https://github.com/arpio23/droidian-images)
 * Poco M2 Pro / Xiaomi Redmi Note 9 Pro / Pro Max / 9S (miatoll) [install guide](https://github.com/miatoll-linux/droidian)
 * Xiaomi Redmi Note 7 Pro (violet) [install guide](https://devices.droidian.org/devices/violet)
