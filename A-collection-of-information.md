@@ -130,7 +130,7 @@ You may need to set the `LC_CTYPE` environment variable to one supporting compos
 
 It is recommended to add the `--server` argument to that command and autostart it with Phosh (add a script in `~/.config/autostart`), so that `footclient` can be started more quickly than independent `foot` processes, and attached to the pre-loaded server. If you have a hardware keyboard, then setting a global keybinding for `footclient` in Phosh settings allows quickly spawning a new terminal window from anywhere without pulling the app launcher.
 
-## Start Sway as a WM nested in Phosh:
+## Start Sway as a WM nested in Phosh
 ```
 sudo apt install sway
 WLR_BACKENDS=wayland sway
