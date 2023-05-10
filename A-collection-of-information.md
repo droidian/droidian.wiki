@@ -122,8 +122,8 @@ GSI images (as in the Android sense) must work otherwise your device wouldn't ge
 `ssh root@192.168.2.15 "dd if=/dev/mapper/droidian_encrypted | gzip -c" | dd of=bk.img.gz status=progress`
 
 # Software quirks and fixes
-## Telegram Desktop: compose and dead keys not recognized
-If you use a keyboard layout with dead keys like en_US intl with dead keys, or any layout with compose key enabled, you'll see that `telegram-desktop` just ignores it. It fails to read from the Compose file shipped with the system and needs it in your `$HOME`. Running this should fix the issue: `ln -s /usr/share/X11/locale/en_US.UTF-8/Compose ~/.XCompose` ([source](https://github.com/telegramdesktop/tdesktop/issues/1041#issuecomment-1315722659)).
+## Telegram Desktop (and perhaps any Qt software): compose and dead keys not recognized
+If you use a keyboard layout with dead keys like en_US intl with dead keys, or any layout with compose key enabled, you'll see that `telegram-desktop` just ignores it, and perhaps all Qt applications show the same issue. They fail to read from the Compose file shipped with the system and need it in your `$HOME`. Running this should fix the issue: `ln -s /usr/share/X11/locale/en_US.UTF-8/Compose ~/.XCompose` ([source](https://github.com/telegramdesktop/tdesktop/issues/1041#issuecomment-1315722659)).
 
 ## Foot: compose and dead keys not recognized
 You may need to set the `LC_CTYPE` environment variable to one supporting compose and dead keys: `LC_CTYPE="en_US.utf8" foot -c $HOME/.config/foot/foot.ini`.
