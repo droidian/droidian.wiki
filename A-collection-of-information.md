@@ -121,7 +121,7 @@ GSI images (as in the Android sense) must work otherwise your device wouldn't ge
 ## Backup an encrypted partition (Eugenio / 2022-07-11).
 `ssh root@192.168.2.15 "dd if=/dev/mapper/droidian_encrypted | gzip -c" | dd of=bk.img.gz status=progress`
 
-# Software quirks and fixes
+# Software quirks, fixes and tips
 ## Telegram Desktop (and perhaps any Qt software): compose and dead keys not recognized
 If you use a keyboard layout with dead keys like en_US intl with dead keys, or any layout with compose key enabled, you'll see that `telegram-desktop` just ignores it, and perhaps all Qt applications show the same issue. They fail to read from the Compose file shipped with the system and need it in your `$HOME`. Running this should fix the issue: `ln -s /usr/share/X11/locale/en_US.UTF-8/Compose ~/.XCompose` ([source](https://github.com/telegramdesktop/tdesktop/issues/1041#issuecomment-1315722659)).
 
@@ -135,6 +135,8 @@ It is recommended to add the `--server` argument to that command and autostart i
 sudo apt install sway
 WLR_BACKENDS=wayland sway
 ```
+This will open a window in Phosh, containing a desktop with SwayWM. The resolution in that window will depend on your Phosh scaling factor. If Phosh is scaled to 100%, then the window will be in the native resolution of your screen; if Phosh is scale to 200%, then the resolution of the window wil be halved. If used for convergence with an external monitor, then it is recommended first setting Phosh scaling factor to 100% before starting Sway and moving the window to the external monitor.
+
 See demo and limitations here: https://youtu.be/WkxzsoP8BvI?t=150
 
 ## Waydroid with GAPPS
