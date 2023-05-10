@@ -123,12 +123,12 @@ GSI images (as in the Android sense) must work otherwise your device wouldn't ge
 
 # Software quirks and fixes
 ## Telegram Desktop: compose and dead keys not recognized
-If you use a keyboard layout with dead keys like en_US intl with dead keys, or any layout with compose key enabled, you'll see that `teegram-desktop` just ignores it. It fails to read from the Compose file shipped with the system and needs it in your `$HOME`. Running this should fix the issue: `ln -s /usr/share/X11/locale/en_US.UTF-8/Compose ~/.XCompose` ([source](https://github.com/telegramdesktop/tdesktop/issues/1041#issuecomment-1315722659)).
+If you use a keyboard layout with dead keys like en_US intl with dead keys, or any layout with compose key enabled, you'll see that `telegram-desktop` just ignores it. It fails to read from the Compose file shipped with the system and needs it in your `$HOME`. Running this should fix the issue: `ln -s /usr/share/X11/locale/en_US.UTF-8/Compose ~/.XCompose` ([source](https://github.com/telegramdesktop/tdesktop/issues/1041#issuecomment-1315722659)).
 
 ## Foot: compose and dead keys not recognized
 You may need to set the `LC_CTYPE` environment variable to one supporting compose and dead keys: `LC_CTYPE="en_US.utf8" foot -c $HOME/.config/foot/foot.ini`.
 
-It is recommended to add the `--server` argument to that command and autostart it with Phosh (add a script in `~/.config/autostart`), so that `footclient` can be started more quickly than independent `foot` processes, and attached to this pre-loaded server. If you have a hardware keyboard, then setting a global keybinding to `footclient` in Phosh settings allows quickly spawning a new terminal window from anywhere without pulling the app launcher.
+It is recommended to add the `--server` argument to that command and autostart it with Phosh (add a script in `~/.config/autostart`), so that `footclient` can be started more quickly than independent `foot` processes, and attached to the pre-loaded server. If you have a hardware keyboard, then setting a global keybinding for `footclient` in Phosh settings allows quickly spawning a new terminal window from anywhere without pulling the app launcher.
 
 ## Start Sway as a WM nested in Phosh:
 ```
