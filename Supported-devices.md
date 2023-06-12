@@ -21,7 +21,7 @@ Droidian aims to support Android 8, 9, 10, and 11 devices, depending on device k
 * Samsung Galaxy S9 (Exynos) (starlte) [install guide](https://devices.droidian.org/devices/starlte)
 * Samsung Galaxy S9+ (Exynos) (star2lte) [install guide](https://devices.droidian.org/devices/star2lte)
 * Samsung Galaxy Note 9 (Exynos) (crownlte) [install guide](https://devices.droidian.org/devices/crownlte)
-* OnePlus 3/3T (oneplus3) [install guide](https://gitbub.com/Droidian-oneplus3/device-page)
+* OnePlus 3/3T (oneplus3) [install guide](https://github.com/Droidian-oneplus3/device-page)
 
 These devices have had past support for Droidian, but may no longer have active maintenance and could be running outdated versions with broken packages. Installing on these devices may result in numerous issues and roadblocks. If you are interested in maintaining the device or contributing to its progress, please reach out to the [Droidian Telegram](https://t.me/DroidianLinux) group or submit a merge request.
 * Asus Zenfone Max Pro M2 (X01BD)
