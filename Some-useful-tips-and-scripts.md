@@ -44,5 +44,5 @@ make sure to replace rmnet_data0 with your interface
 
 ## Enable desktop mode without a monitor plugged in
 
-in `/etc/machine-info` change the value of CHASSIS from handset to desktop.
+in `/etc/machine-info` change the value of CHASSIS from handset to desktop. now on screen keyboard can be enabled in settings->accessibility.
 To go back to default change it back to handset
