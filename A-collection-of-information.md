@@ -1,9 +1,9 @@
 Here is a list of information provided by the community to ease the usage of Droidian for the end user
 
-# The devices (26-04-2023)
+# The devices (20-06-2023)
 
 ## Currently supported devices 
-* Volla Phone (volla-yggdrasil)
+* Volla Phone (yggdrasil)
 * Volla Phone 22 (mimameid)
 * F(x)tec Pro¹ (qx1000)
 * F(x)tec Pro¹-X (qx1050)
