@@ -1,6 +1,6 @@
 Welcome to the Droidian wiki!
 
-Droidian is a GNU/Linux distribution based on top of Mobian, a Debian-based distribution for mobile devices. The goal of Droidian is to be able to run Mobian on Android phones.
+Droidian is a GNU/Linux distribution based on Debian for mobile devices. The goal of Droidian is to be able to run Debian on Android phones.
 
 This is accomplished by using well-known technologies such as [libhybris](https://github.com/libhybris/libhybris) and [Halium](https://halium.org/).
 
