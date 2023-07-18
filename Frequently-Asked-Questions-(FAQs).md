@@ -1,6 +1,6 @@
 
 ### What is Droidian?
- Droidian is a GNU/Linux distribution based on top of Debian with Mobian repositories on top providing a Debian-based distribution for mobile devices. The goal of Droidian is to be able to run [Mobian](https://mobian-project.org/) on Android phones.This is accomplished by using well-known technologies such as libhybris and [Halium](https://halium.org/).Drodian is a downstream Mobian derivative
+ Droidian is a GNU/Linux distribution based on top of Debian with Mobian repositories on top providing a Debian-based distribution for mobile devices. The goal of Droidian is to be able to run Debian on Android phones.This is accomplished by using well-known technologies such as libhybris and [Halium](https://halium.org/).
 
 ### What is Halium?
  Halium is the collaborative project to unify the Hardware Abstraction Layer for projects which run GNU/Linux on mobile devices with pre- installed Android.
@@ -9,7 +9,7 @@
  Droidian uses the Halium container in combination with libhybris to use Android drivers in a Linux userspace. On the other hand, Mobian uses fully open source drivers and a mainline kernel to achieve the same outcome
 
 ### What makes Droidian different from Ubuntu touch ?
- Droidian uses Debian (Originally Mobian) as a base and It can be treated as a desktop operating system modified to run on Android devices.
+ Droidian uses Debian as a base and It can be treated as a desktop operating system modified to run on Android devices.
  While Ubuntu Touch is built as a GNU/Linux operating system with user friendliness in mind.
 
 ### Which device is the best to give Droidian a try? 
@@ -22,7 +22,7 @@ Have a look at the list of [officially supported devices](https://devices.droidi
 You can follow the porting guide available [here](https://github.com/droidian/porting-guide)
 
 ### Can an Ubuntu touch devices run Droidian?
- Droidian based on Mobian and utilizes Halium to interact Android devices, since Ubuntu touch also utilizes Halium, if a device has been ported to Ubuntu Touch using Halium 9 or 10 or 11, it is likely that it can run Droidian without the need to change anything in the kernel provided by UBports.
+ Droidian based on Debian and utilizes Halium to interact Android devices, since Ubuntu touch also utilizes Halium, if a device has been ported to Ubuntu Touch using Halium 9 or 10 or 11, it is likely that it can run Droidian without the need to change anything in the kernel provided by UBports.
 
 ### Why does Droidian use the Android kernel? Why not mainline linux kernel?
 We rely on the Android Linux kernel and drivers to make all of the functionality provided by Android drivers work.
@@ -43,6 +43,4 @@ for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some
 for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some-useful-tips-and-scripts#how-to-connect-via-ssh)
 
 ### How to change password/PIN?
- Although the virtual keyboard can be used to input letters as well, we recommend to use numbers only.
-
-```sudo passwd droidian```
+ Password can be changed in the settings app the minimum number of characters being 6.
