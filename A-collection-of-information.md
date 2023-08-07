@@ -139,13 +139,3 @@ WLR_BACKENDS=wayland sway
 This will open a window in Phosh, containing a desktop with SwayWM. The resolution in that window will depend on your Phosh scaling factor. If Phosh is scaled to 100%, then the window will be in the native resolution of your screen; if Phosh is scale to 200%, then the resolution of the window wil be halved. If used for convergence with an external monitor, then it is recommended first setting Phosh scaling factor to 100% before starting Sway and moving the window to the external monitor.
 
 See demo and limitations here: https://youtu.be/WkxzsoP8BvI?t=150
-
-## Waydroid with GAPPS
-If you really want them, Waydroid can support Google services:
-
-```
-sudo apt install waydroid
-sudo rm /usr/share/waydroid-extras/images/*
-sudo waydroid init -f -s GAPPS
-```
-Beware that this will delete your pre-existing Waydroid images if you had installed before already, you may want to use `mv` to move the images instead of deleting them with `rm`.
