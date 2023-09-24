@@ -33,4 +33,4 @@ These devices have had past support for Droidian, but may no longer have active 
 * Xiaomi Poco X3 NFC (surya)
 * Volla Phone 22 (mimameid)
 
-Visit [devices.droidian.org/devices](https://devices.droidian.org/devices/) for more information
+Visit [devices.droidian.org](https://devices.droidian.org/) for more information
