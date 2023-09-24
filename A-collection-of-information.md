@@ -4,7 +4,6 @@ Here is a list of information provided by the community to ease the usage of Dro
 
 ## Currently supported devices 
 * Volla Phone (yggdrasil)
-* Volla Phone 22 (mimameid)
 * F(x)tec Pro¹ (qx1000)
 * F(x)tec Pro¹-X (qx1050)
 * Sony Xperia 5 (bahamut)
@@ -18,11 +17,7 @@ Here is a list of information provided by the community to ease the usage of Dro
 
 ## Devices popular here with working community ports:
 * Moto G Power (sofia)	[install guide](https://github.com/arpio23/droidian-images)
-* Xiaomi Redmi Note 7 Pro (violet) [install guide](https://devices.droidian.org/devices/violet)
-* Xiaomi MIX 3 (perseus) [install guide](https://devices.droidian.org/devices/perseus)
 * Xiaomi Redmi 9A (dandelion) [install guide](https://github.com/droidian-mt6765/device-page)
-* Xiaomi Poco X3 (karna) [install guide](https://devices.droidian.org/devices/karna)
-* Xiaomi Poco X3 NFC (surya) [install guide](https://devices.droidian.org/devices/surya)
 * Samsung Galaxy S9 (Exynos) (starlte) [install guide](https://devices.droidian.org/devices/starlte)
 * Samsung Galaxy S9+ (Exynos) (star2lte) [install guide](https://devices.droidian.org/devices/star2lte)
 * Samsung Galaxy Note 9 (Exynos) (crownlte) [install guide](https://devices.droidian.org/devices/crownlte)
@@ -34,6 +29,11 @@ These devices have had past support for Droidian, but may no longer have active 
 * Xiaomi 6X (wayne)
 * Xiaomi Mi A2 (jasmine)
 * Xiaomi Mi 9T (davinci)
+* Xiaomi MIX 3 (perseus)
+* Xiaomi Poco X3 (karna)
+* Xiaomi Poco X3 NFC (surya)
+* Xiaomi Redmi Note 7 Pro (violet)
+* Volla Phone 22 (mimameid)
 
 ## Unlocked phone.
 To use an other OS/ROM than the default OS of the smartphone, the smartphone must be unlocked. Be aware, in some case the warranty will be loosed.
