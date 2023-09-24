@@ -1,6 +1,6 @@
 Here is a list of information provided by the community to ease the usage of Droidian for the end user
 
-# The devices (20-06-2023)
+# The devices (23-09-2023)
 
 ## Currently supported devices 
 * Volla Phone (yggdrasil)
@@ -17,10 +17,10 @@ Here is a list of information provided by the community to ease the usage of Dro
 
 ## Devices popular here with working community ports:
 * Moto G Power (sofia)	[install guide](https://github.com/arpio23/droidian-images)
-* Xiaomi Redmi 9A (dandelion) [install guide](https://github.com/droidian-mt6765/device-page)
-* Samsung Galaxy S9 (Exynos) (starlte) [install guide](https://devices.droidian.org/devices/starlte)
-* Samsung Galaxy S9+ (Exynos) (star2lte) [install guide](https://devices.droidian.org/devices/star2lte)
-* Samsung Galaxy Note 9 (Exynos) (crownlte) [install guide](https://devices.droidian.org/devices/crownlte)
+* Xiaomi Redmi 9A (dandelion)
+* Samsung Galaxy S9 (Exynos) (starlte)
+* Samsung Galaxy S9+ (Exynos) (star2lte)
+* Samsung Galaxy Note 9 (Exynos) (crownlte)
 
 These devices have had past support for Droidian, but may no longer have active maintenance and could be running outdated versions with broken packages. Installing on these devices may result in numerous issues and roadblocks. If you are interested in maintaining the device or contributing to its progress, please reach out to the [Droidian Telegram](https://t.me/DroidianLinux) group or submit a merge request.
 * Asus Zenfone Max Pro M2 (X01BD)
