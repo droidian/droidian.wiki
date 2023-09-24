@@ -14,7 +14,7 @@ Droidian aims to support Android 8, 9, 10, 11 and 12 devices, depending on devic
 * OnePlus 3/3T (oneplus3)
 
 ## Devices popular here with working community ports:
-* Moto G Power (sofia) [install guide](https://github.com/arpio23/droidian-images)
+* Moto G Power (sofia)
 * Xiaomi Redmi 9A (dandelion)
 * Samsung Galaxy S9 (Exynos) (starlte)
 * Samsung Galaxy S9+ (Exynos) (star2lte)
