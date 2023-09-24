@@ -28,7 +28,7 @@ These devices have had past support for Droidian, but may no longer have active 
 * Xiaomi Mi A2 (jasmine)
 * Xiaomi Mi 9T (davinci)
 * Xiaomi Redmi Note 7 Pro
-* Xiaomi MIX 3
+* Xiaomi MIX 3 (perseus)
 * Xiaomi Poco X3 (karna)
 * Xiaomi Poco X3 NFC (surya)
 * Volla Phone 22 (mimameid)
