@@ -35,6 +35,8 @@ These devices have had past support for Droidian, but may no longer have active 
 * Xiaomi Redmi Note 7 Pro (violet)
 * Volla Phone 22 (mimameid)
 
+Visit [devices.droidian.org](https://devices.droidian.org/) for information about installation.
+
 ## Unlocked phone.
 To use an other OS/ROM than the default OS of the smartphone, the smartphone must be unlocked. Be aware, in some case the warranty will be loosed.
 
