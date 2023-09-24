@@ -74,7 +74,9 @@ For older phones (which Droidian will *probably* not work with anyways but you c
 ## Resize 'rootfs.img'
 To resize rootfs boot TWRP and type following commands:  
 `# e2fsck -f /data/rootfs.img`  
-`# resize2fs /data/rootfs.img 16G`  
+`# resize2fs /data/rootfs.img 16G`
+
+Resizing is not needed for official devices.  
 
 ## Hotspot network
 Hotspot networks don't have access to mobile data as no routing is done. to fix this iptables can be configured to route the data.
