@@ -2,7 +2,6 @@ Droidian aims to support Android 8, 9, 10, and 11 devices, depending on device k
 
 ## Currently supported devices 
 * Volla Phone (yggdrasil)
-* Volla Phone 22 (mimameid)
 * F(x)tec Pro¹ (qx1000)
 * F(x)tec Pro¹-X (qx1050)
 * Sony Xperia 5 (bahamut)
@@ -32,5 +31,6 @@ These devices have had past support for Droidian, but may no longer have active 
 * Xiaomi MIX 3
 * Xiaomi Poco X3 (karna)
 * Xiaomi Poco X3 NFC (surya)
+* Volla Phone 22 (mimameid)
 
 Visit [devices.droidian.org/devices](https://devices.droidian.org/devices/) for more information
