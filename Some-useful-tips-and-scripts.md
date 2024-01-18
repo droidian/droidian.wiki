@@ -42,6 +42,26 @@ sudo iptables -A FORWARD -i wlan0 -o rmnet_data0 -j ACCEPT
 
 make sure to replace rmnet_data0 with your interface
 
+## Modem not showing up (no 2G/3G/4G Signal symbol on top left)
+
+rebooting modemmanager might help:
+```
+sudo mmcli -m any -r
+```
+
+## Enable GPS
+
+```
+sudo mmcli -m any --location-enable-gps-nmea --location-enable-gps-raw
+```
+to make it accessable for e.g. PureMaps, start Geoclue:
+```
+/usr/libexec/geoclue-2.0/demos/agent 
+```
+
+
+
+
 ## Enable desktop mode without a monitor plugged in
 
 in `/etc/machine-info` change the value of CHASSIS from handset to desktop. now on screen keyboard can be enabled in settings->accessibility.
