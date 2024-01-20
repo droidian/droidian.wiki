@@ -160,8 +160,8 @@ Make script executable:
 chmod +x Mobile-Friendly-Firefox/install.sh
 ```
 
-Run the script (make sure to select "Add Recommended Preferences")
+Run the script (make sure to select "Add Recommended Preferences" and "Hide Extension Button")
 ```
-bash Mobile-Friendly-Firefox/install.sh
+./Mobile-Friendly-Firefox/install.sh
 ```
 restart firefox twice to get the changes applied.
