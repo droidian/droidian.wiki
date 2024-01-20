@@ -143,3 +143,25 @@ WLR_BACKENDS=wayland sway
 This will open a window in Phosh, containing a desktop with SwayWM. The resolution in that window will depend on your Phosh scaling factor. If Phosh is scaled to 100%, then the window will be in the native resolution of your screen; if Phosh is scale to 200%, then the resolution of the window wil be halved. If used for convergence with an external monitor, then it is recommended first setting Phosh scaling factor to 100% before starting Sway and moving the window to the external monitor.
 
 See demo and limitations here: https://youtu.be/WkxzsoP8BvI?t=150
+
+## Make **Firefox** mobile friendly
+
+Purge the old method:
+```
+sudo apt purge firefox-esr-mobile-config
+```
+Clone user0 repo:
+```
+git clone https://codeberg.org/user0/Mobile-Friendly-Firefox.git
+```
+
+Make script executable:
+```
+chmod +x Mobile-Friendly-Firefox/install.sh
+```
+
+Run the script (make sure to select "Add Recommended Preferences")
+```
+bash Mobile-Friendly-Firefox/install.sh
+```
+restart firefox twice to get the changes applied.
