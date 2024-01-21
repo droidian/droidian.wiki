@@ -37,7 +37,7 @@ Yes. The install instructions can be found [here](https://flatpak.org/setup/Debi
 No. Not as of now.
 
 ### Can I run Gnome or SXMO?
-No. Not as of now, but there is someone working on a sxmo port.
+No. Not as of now.
 
 ### How to resize the rootfs?
 for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some-useful-tips-and-scripts#how-to-resize-the-rootfs)
@@ -47,3 +47,8 @@ for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some
 
 ### How to change password/PIN?
  Password can be changed in the settings app the minimum number of characters being 6.
+
+### How to disable keyboard vibration (haptics)?
+
+gsettings set sm.puri.phosh keyboard-feedback false
+
