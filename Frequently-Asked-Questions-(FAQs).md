@@ -37,7 +37,7 @@ Yes. The install instructions can be found [here](https://flatpak.org/setup/Debi
 No. Not as of now.
 
 ### Can I run Gnome or SXMO?
-No. Not as of now.
+Not as of now but its [wip](https://github.com/droidian/droidian/wiki/sxmo)
 
 ### How to resize the rootfs?
 for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some-useful-tips-and-scripts#how-to-resize-the-rootfs)
