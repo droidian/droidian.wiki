@@ -1,0 +1,84 @@
+# sxmo on droidian (wip)
+
+since there are several people interested in having **sxmo** on **droidian** we should share all the information to solve this quest here:
+
+we have to build the wlroots library with patches required to render through Android HAL for graphics.
+
+
+first we install dependencies:
+```
+sudo apt-get install meson \
+  ninja-build \
+  gcc \
+  cmake \
+  expat \
+  libexpat1-dev \
+  libxml2-dev \
+  build-essential \
+  graphviz \
+  doxygen \
+  xsltproc \
+  xmlto \
+  libegl-dev \
+  libgles-dev \
+  libdrm-dev \
+  libgbm-dev \
+  libinput-dev \
+ 
+
+```
+
+we also need **wayland-server**:
+
+```
+git clone https://gitlab.freedesktop.org/wayland/wayland
+```
+
+build it and install (do we need a PREFIX?):
+
+```
+cd wayland
+meson build/ --prefix=PREFIX
+sudo ninja -C build/ install
+```
+
+then we clone the rebased wlroots:
+```
+git clone https://
+github.com/arpio23/wlroots/tree/droidian
+/bookworm
+```
+
+build it:
+```
+cd wlroots
+meson build
+ninja -C build
+```
+
+and install it:
+```
+sudo ninja -C build install
+```
+
+I am not sure if we should have added some patches first? tell me!
+
+then we clone sxmo:
+```
+wip
+```
+and build it:
+```
+wip
+```
+
+make some debian related changes (are they necessary?):
+https://salsa.debian.org/DebianOnMobile-team/sxmo-utils/-/tree/debian/sid/debian/patches
+
+
+add the device profile:
+https://man.sr.ht/~anjan/sxmo-docs-next/SYSTEMGUIDE.md#writing-a-deviceprofile
+
+workaround the notch:
+
+
