@@ -65,8 +65,15 @@ to make it accessable for e.g. PureMaps, start Geoclue:
 /usr/libexec/geoclue-2.0/demos/agent 
 ```
 
-
-
+## Add VPN connection from openvpn file:
+```
+sudo nmcli connection import type openvpn file path/to/vpnfile.ovpn
+```
+add the username to the connection with (replace "${vpnname}" and "${myname}" with yours:
+```
+nmcli connection modify "${vpnname}" +vpn.data username="${myname}"
+```
+then you should be able to enable VPN via Network settings
 
 ## Enable desktop mode without a monitor plugged in
 
