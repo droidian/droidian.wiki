@@ -40,7 +40,7 @@ we also need **wayland-server**:
 git clone https://gitlab.freedesktop.org/wayland/wayland
 ```
 
-build it and install (do we need a PREFIX?):
+build it and install (do we need a PREFIX? or buld without):
 
 ```
 cd wayland
@@ -67,15 +67,18 @@ and install it:
 sudo ninja -C build install
 ```
 
-I am not sure if we should have added some patches first? tell me!
+I am not sure if we should have added some patches somewhere?
 
-then we clone sxmo:
+then we build [sxmo](https://git.sr.ht/~mil/sxmo-utils)
+
 ```
-wip
+git clone https://git.sr.ht/~mil/sxmo-build
 ```
-and build it:
+make it executable and build:
 ```
-wip
+cd sxmo-build
+sudo chmod +x sxmo_build_all.sh
+sxmo_build_all.sh --wayland
 ```
 
 make some debian related changes (are they necessary?):
