@@ -24,7 +24,11 @@ sudo apt-get install meson \
   libdrm-dev \
   libgbm-dev \
   libinput-dev \
- 
+  libxkbcommon-dev \
+  libpixman-1-dev \
+  libpng-dev \
+  libavcodec-dev \
+  libavformat-dev 
 
 ```
 
