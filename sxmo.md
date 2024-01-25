@@ -28,7 +28,8 @@ sudo apt-get install meson \
   libpixman-1-dev \
   libpng-dev \
   libavcodec-dev \
-  libavformat-dev 
+  libavformat-dev \
+  android-headers-28
 
 ```
 
