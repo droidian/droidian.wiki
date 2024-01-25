@@ -69,16 +69,17 @@ sudo ninja -C build install
 
 I am not sure if we should have added some patches somewhere?
 
-then we build [sxmo](https://git.sr.ht/~mil/sxmo-utils)
+then we build [sxmo](https://git.sr.ht/~stacyharper/sxmo-factory)
 
+does this script work on debian?
 ```
-git clone https://git.sr.ht/~mil/sxmo-build
+git clone https://git.sr.ht/~stacyharper/sxmo-factory
 ```
 make it executable and build:
 ```
-cd sxmo-build
-sudo chmod +x sxmo_build_all.sh
-sxmo_build_all.sh --wayland
+cd sxmo-factory
+sudo chmod +x build.sh
+sxmo.sh --wayland
 ```
 
 make some debian related changes (are they necessary?):
