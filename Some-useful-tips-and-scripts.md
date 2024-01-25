@@ -10,6 +10,12 @@ To resize rootfs, boot to TWRP, open Terminal under Advanced, and type the follo
 This will resize the rootfs to 16 GB.
 
 ## How to connect via SSH?
+
+enable ssh on device
+```
+sudo systemctl enable ssh
+```
+then plugin via usb and:
 ```
 ssh droidian@10.15.19.82
 ```
