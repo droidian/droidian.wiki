@@ -49,6 +49,6 @@ for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some
  Password can be changed in the settings app the minimum number of characters being 6.
 
 ### How to disable keyboard vibration (haptics)?
+gsettings set org.sigxcpu.feedbackd.application:/org/sigxcpu/feedbackd/application/sm-puri-squeekboard/ profile silent
 
-gsettings set sm.puri.phosh keyboard-feedback false
 
