@@ -29,7 +29,8 @@ sudo apt-get install meson \
   libpng-dev \
   libavcodec-dev \
   libavformat-dev \
-  android-headers-28
+  android-headers-28 \
+  libhybris-dev
 
 ```
 
