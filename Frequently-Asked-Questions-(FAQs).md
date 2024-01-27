@@ -34,10 +34,10 @@ Yes, Waydroid can provide a pretty much complete Android experience. Use [this](
 Yes. The install instructions can be found [here](https://flatpak.org/setup/Debian)
 
 ### Can I run KDE or Plasma Mobile?
-No. Not as of now.
+No
 
 ### Can I run Gnome or SXMO?
-Not as of now but its [wip](https://github.com/droidian/droidian/wiki/sxmo)
+No
 
 ### How to resize the rootfs?
 for instructions refer the [link](https://github.com/droidian/droidian/wiki/Some-useful-tips-and-scripts#how-to-resize-the-rootfs)
