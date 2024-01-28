@@ -65,7 +65,7 @@ to make it accessable for e.g. PureMaps, start Geoclue:
 /usr/libexec/geoclue-2.0/demos/agent 
 ```
 
-## Add VPN connection from openvpn file:
+## Add VPN connection from openvpn file
 ```
 sudo nmcli connection import type openvpn file path/to/vpnfile.ovpn
 ```
@@ -74,6 +74,19 @@ add the username to the connection with (replace "${vpnname}" and "${myname}" wi
 nmcli connection modify "${vpnname}" +vpn.data username="${myname}"
 ```
 then you should be able to enable VPN via Network settings
+
+## Screenshot with phosh
+
+long press the power button, then you need to paste:
+```
+sudo apt-get install wl-paste
+```
+```
+wl-paste > ~/Pictures/Screenshots/"$(date +'%Y-%m-%d_%H:%M:%S').png"
+```
+
+
+
 
 ## Enable desktop mode without a monitor plugged in
 
