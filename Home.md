@@ -19,4 +19,4 @@ This is accomplished by using well-known technologies such as [libhybris](https:
 
 ## Some unofficial informations
 
-*[ Information from the Matrix channel ](https://github.com/droidian/droidian/wiki/A-collection-of-information)
+* [ Information from the Matrix channel users](https://github.com/droidian/droidian/wiki/A-collection-of-information)
