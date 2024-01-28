@@ -79,7 +79,7 @@ then you should be able to enable VPN via Network settings
 
 long press the power button, then you need to paste:
 ```
-sudo apt-get install wl-paste
+sudo apt-get install wl-clipboard
 ```
 ```
 wl-paste > ~/Pictures/Screenshots/"$(date +'%Y-%m-%d_%H:%M:%S').png"
