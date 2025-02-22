@@ -14,7 +14,7 @@ If you really want them, Waydroid can support Google services:
 
 ```
 sudo apt install waydroid
-sudo rm /usr/share/waydroid-extras/images/*
+sudo rm /usr/share/waydroid-extra/images/*
 sudo waydroid init -f -s GAPPS
 ```
 Beware that this will delete your pre-existing Waydroid images if you had installed before already, you may want to use `mv` to move the images instead of deleting them with `rm`.
