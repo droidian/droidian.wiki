@@ -92,3 +92,10 @@ wl-paste > ~/Pictures/Screenshots/"$(date +'%Y-%m-%d_%H:%M:%S').png"
 
 in `/etc/machine-info` change the value of CHASSIS from handset to desktop. now on screen keyboard can be enabled in settings->accessibility.
 To go back to default change it back to handset
+
+## Start GUI application as root
+
+To start an GUI application as root type (for example : gedit)  
+```
+sudo -E gedit
+```
