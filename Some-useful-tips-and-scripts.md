@@ -21,6 +21,13 @@ ssh droidian@10.15.19.82
 ```
 the password is 1234 by default
 
+If no new network interface is showing up on your computer when you plug usb in, you may need to install droidian-devtools on the phone and restart the device. 
+``` 
+sudo apt install droidian-devtools 
+```
+
+Additionally, if the host is Windows, and the RNDIS device in device manager shows up as broken, you may need to update the driver: Browse my computer for drivers -> Let me pick from a list -> Network Adapters -> Microsoft -> USB RNDIS Adapter
+
 ## Change password
 Open up the terminal app and run
 
