@@ -13,8 +13,8 @@ To install Waydroid, run the following in your command line:
 If you really want them, Waydroid can support Google services:
 
 ```
-sudo apt install waydroid
-sudo rm /usr/share/waydroid-extra/images/*
+sudo rm -f /etc/apt/preferences.d/waydroid-system
+sudo apt install waydroid waydroid-{system,vendor}-custom
 sudo waydroid init -f -s GAPPS
 ```
 Beware that this will delete your pre-existing Waydroid images if you had installed before already, you may want to use `mv` to move the images instead of deleting them with `rm`.
